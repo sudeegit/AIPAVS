@@ -1,0 +1,3 @@
+timestamp,claim_id,policy_score,ml_score,verdict
+2026-06-14 00:02:00.048440,CLM001,0,4.0,GENUINE
+2026-06-14 00:02:00.076708,CLM002,85,100.0,FRAUD

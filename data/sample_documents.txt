@@ -1,0 +1,32 @@
+Claim ID: CLM001
+
+Patient Age: 25
+
+Diagnosis: Appendicitis
+
+Procedure: Appendectomy
+
+Claim Amount: 45000
+
+Admission Days: 3
+
+Documents Present: 4
+
+Duplicate Claim: No
+
+
+Claim ID: CLM002
+
+Patient Age: 18
+
+Diagnosis: Hip Replacement
+
+Procedure: Hip Surgery
+
+Claim Amount: 350000
+
+Admission Days: 30
+
+Documents Present: 2
+
+Duplicate Claim: Yes

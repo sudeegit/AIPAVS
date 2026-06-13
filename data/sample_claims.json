@@ -1,0 +1,23 @@
+[
+  {
+    "claim_id": "CLM001",
+    "age": 25,
+    "diagnosis": "Appendicitis",
+    "procedure": "Appendectomy",
+    "claim_amount": 45000,
+    "admission_days": 3,
+    "documents_present": 4,
+    "duplicate_claim": false
+  },
+
+  {
+    "claim_id": "CLM002",
+    "age": 18,
+    "diagnosis": "Hip Replacement",
+    "procedure": "Hip Surgery",
+    "claim_amount": 350000,
+    "admission_days": 30,
+    "documents_present": 2,
+    "duplicate_claim": true
+  }
+]
